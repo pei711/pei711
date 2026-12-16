@@ -1,33 +1,123 @@
-## Hi, I'm Zz 👋
+<div align="center">
 
-厦门大学通信工程本科在读，专注 AI Agent 开发，给 Dify、OpenHands、nanobot 等开源项目提交的 PR 已有 94 个被合并，其中 88 个在 10k star 以上的项目。
+# Hi, I'm Junpei Zhang 👋
 
-### 🚀 项目
+### AI Agent Engineering · Java Backend · Open-Source Contributor
 
-- **[CodeFlow-harness](https://github.com/pei711/CodeFlow-harness)**：支持并发和多轮对话的 Agent Harness，带上下文治理、混合记忆检索、断点恢复和 Shell 沙箱。
-- **[邻里药房](https://github.com/pei711/linli-pharmacy)**：医药服务平台（Spring Boot + Vue），支持门店批次库存（FEFO）、C 端在线预约、多级缓存与 AI 经营助手。
+CS / Communication Engineering undergrad at Xiamen University, building reliable AI agent harnesses ([CodeFlow-harness](https://github.com/pei711/CodeFlow-harness)) and high-concurrency Java backend systems ([Linli Pharmacy](https://github.com/pei711/linli-pharmacy)), with **94 merged PRs** across open-source projects including [Headroom](https://github.com/headroomlabs-ai/headroom), [nanobot](https://github.com/HKUDS/nanobot), [Dify](https://github.com/langgenius/dify), and [OpenHands](https://github.com/OpenHands/OpenHands).
 
-### 🌟 开源贡献
+[![Followers](https://img.shields.io/github/followers/pei711?style=for-the-badge&logo=github&label=Follow&color=181717)](https://github.com/pei711?tab=followers)
+[![Email](https://img.shields.io/badge/Email-1259636180%40qq.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1259636180@qq.com)
 
-- **Dify**（163k⭐）：[保持重放时工具调用 ID 稳定](https://github.com/langgenius/dify/pull/43796)
-- **claude-mem**（123k⭐）：[收敛 Windows 启动器对 Bun 运行时的搜索范围](https://github.com/thedotmack/claude-mem/pull/4966)
-- **Agent-Reach**（121k⭐）：[在 Windows npm 垫片下完整保留命令参数](https://github.com/Panniantong/Agent-Reach/pull/860)
-- **OpenHands**（96k⭐）：[展示具体的 MCP 请求头校验错误](https://github.com/OpenHands/OpenHands/pull/17966)
-- **Headroom**（82k⭐）：[批量压缩中强制执行 role、mutable 与 cache zone 守卫](https://github.com/headroomlabs-ai/headroom/pull/4494)
-- **Cline**（72k⭐）：[不再把 LiteLLM 的旧版 max_tokens 当作输入预算](https://github.com/cline/cline/pull/15499)
-- **nanobot**（51k⭐）：[支持连接无工具能力的 MCP 服务](https://github.com/HKUDS/nanobot/pull/6019)
-- **CopilotKit**（39k⭐）：[按 transcript 顺序配对复用的工具调用 ID](https://github.com/CopilotKit/CopilotKit/pull/7996)
-- **GPT Researcher**（31k⭐）：[Bing 搜索应用 query_domains 并加固载荷解析](https://github.com/assafelovic/gpt-researcher/pull/2268)
-- **AI SDK**（29k⭐）：[在下一轮流式执行轮间压缩](https://github.com/vercel/ai/pull/24407)
+</div>
 
-### 🛠 技术栈
+## Featured projects
 
-- **AI Agent 开发**：Agent Harness、上下文工程、RAG、MCP、多 Agent 协作
-- **Python**：Agent 框架与工具链开发
-- **Java**：Spring Boot、MySQL、Redis
-- **全栈**：Vue、Docker、Nginx
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pei711/CodeFlow-harness">CodeFlow-harness</a> · 58 ★ · AI Agent Harness</h3>
+      <p>Multi-session Coding Agent runtime in Python (<code>asyncio</code>, Git Worktree, SRT Sandbox, Context Engine). Features Savepoint auto-rollback with failure memory (100 deterministic tests), Workspace Checkpoint/Resume (P95 latency <code>13.57s → 11.66s</code> across 4,160 runs; 90 replays, 0 escapes), and SWE-bench 50-task evaluation raising solve rate <code>32% → 46%</code> with <code>-13.44%</code> input tokens.</p>
+      <a href="https://github.com/pei711/CodeFlow-harness">Explore project →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pei711/linli-pharmacy">Linli Pharmacy (邻里药房)</a> · 31 ★ · Java Backend</h3>
+      <p>High-concurrency community pharmacy platform (Spring Boot, MySQL, Redis Lua, Kafka, Caffeine, LangChain4j). Built sharded Lua stock pre-allocation + Outbox/Kafka async ordering with FEFO batch locking (1,000-for-100 stress test, zero overselling), two-level caching with Pub/Sub invalidation, and slow-call isolation reducing P99 <code>3,036 ms → 57.25 ms</code> with self-healing across 9 fault injections.</p>
+      <a href="https://github.com/pei711/linli-pharmacy">Explore project →</a>
+    </td>
+  </tr>
+</table>
 
-### 📬 联系我
+## Open-source contributions
 
-- 邮箱：1259636180@qq.com
-- 微信：zhangjunpei822729
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/headroomlabs-ai/headroom">Headroom</a> · 82k+ ★ · Core PR #4494</h3>
+      <p>Unified single and batch compression protection guards so system prompts and immutable messages are never compressed, enforced static Prompt Cache prefix checks to prevent KV-cache misses, and added 162 lines of mixed-batch regression tests.</p>
+      <a href="https://github.com/headroomlabs-ai/headroom/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">View contributions →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/HKUDS/nanobot">nanobot</a> · 50k+ ★ · 3 merged PRs</h3>
+      <p>Implemented capability-aware MCP discovery for resource/prompt-only servers, cursor pagination with cycle guards and atomic tool registration (<code>#6018</code>, <code>#6019</code>), and a WHATWG SSE UTF-8 BOM fix preserving the first streamed event (<code>#6050</code>).</p>
+      <a href="https://github.com/HKUDS/nanobot/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">View contributions →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/langgenius/dify">Dify</a> · 163k+ ★ · 2 merged PRs</h3>
+      <p>Preserved stable tool-call IDs during agent execution replay (<code>#43796</code>) and improved E2B runtime metering documentation in agent docs (<code>#46904</code>).</p>
+      <a href="https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">View contributions →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/OpenHands/OpenHands">OpenHands</a> · 95k+ ★ · 2 merged PRs</h3>
+      <p>Surfaced header-specific MCP validation errors for clearer diagnostics (<code>#17966</code>) and refined Escape-key popover/modal interaction handling (<code>#17967</code>).</p>
+      <a href="https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">View contributions →</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/cline/cline">Cline</a> · 72k+ ★ · 2 merged PRs</h3>
+      <p>Stopped legacy LiteLLM <code>max_tokens</code> values from being misread as input context budgets when <code>max_output_tokens</code> is configured (<code>#15499</code>), plus SDK/package doc fixes.</p>
+      <a href="https://github.com/cline/cline/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">View contributions →</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/assafelovic/gpt-researcher">GPT Researcher</a> · 31k+ ★ · 16 merged PRs</h3>
+      <p>Hardened 10+ search retrievers with consistent <code>query_domains</code> filtering, non-positive <code>max_results</code> guards, payload parsing safety, document loader edge cases, and explicit LLM failure logging.</p>
+      <a href="https://github.com/assafelovic/gpt-researcher/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">View contributions →</a>
+    </td>
+  </tr>
+</table>
+
+<sub>Verified on 2026-12-16: <a href="https://github.com/pulls?q=is%3Apr+author%3Apei711+is%3Amerged+-user%3Apei711">94 merged external PRs</a> across open-source projects, also including <a href="https://github.com/CopilotKit/CopilotKit/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">CopilotKit</a> (3 PRs), <a href="https://github.com/vercel/ai/pull/24407">Vercel AI SDK</a>, <a href="https://github.com/PrefectHQ/fastmcp/pull/5570">FastMCP</a>, and <a href="https://github.com/agentscope-ai/agentscope/pull/3504">AgentScope</a>.</sub>
+
+## What I work on
+
+- **AI Agent Harness & Runtime** — multi-session `asyncio` scheduling, Git Worktree workspace isolation, SRT Sandbox least-privilege execution, Savepoint auto-rollback, failure memory, and Checkpoint/Resume.
+- **Context, MCP & Evaluation** — layered context compression, Prompt Cache prefix protection, MCP capability discovery and pagination, SSE streaming reliability, trajectory replay, and SWE-bench / LLM-as-a-Judge evaluation.
+- **High-Concurrency Java Backend** — Spring Boot service design, Redis Lua sharded inventory control, MySQL MVCC/locking and FEFO composite indexing, and Caffeine + Redis two-level cache consistency.
+- **Distributed Reliability & Governance** — Transactional Outbox + Kafka reliable delivery, idempotent consumers, dead-letter retries, token-bucket rate limiting, bounded-pool slow-call isolation, fallback degradation, and reconciliation.
+- **Open-Source Engineering** — root-cause runtime and protocol fixes, deterministic regression tests, and reproducible verification across active AI Agent frameworks.
+
+## GitHub snapshot
+
+<div align="center">
+  <a href="https://github-readme-stats-one-bice.vercel.app/api?username=pei711&show_icons=true&include_all_commits=true&hide=contribs&v=20261216#gh-light-mode-only" target="_blank">
+    <img src="https://github-readme-stats-one-bice.vercel.app/api?username=pei711&show_icons=true&include_all_commits=true&hide=contribs&v=20261216#gh-light-mode-only" alt="Junpei Zhang's GitHub statistics" height="185" />
+  </a>
+  <a href="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=pei711&layout=compact&langs_count=8&custom_title=Languages%20in%20my%20repos&v=20261216#gh-light-mode-only">
+    <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=pei711&layout=compact&langs_count=8&custom_title=Languages%20in%20my%20repos&v=20261216#gh-light-mode-only" alt="Languages by code size in Junpei Zhang's public, non-forked repositories" height="185" />
+  </a>
+</div>
+
+<div align="center">
+  <a href="https://github-readme-stats-one-bice.vercel.app/api?username=pei711&theme=calm&show_icons=true&include_all_commits=true&hide=contribs&v=20261216#gh-dark-mode-only" target="_blank">
+    <img src="https://github-readme-stats-one-bice.vercel.app/api?username=pei711&theme=calm&show_icons=true&include_all_commits=true&hide=contribs&v=20261216#gh-dark-mode-only" alt="Junpei Zhang's GitHub statistics" height="185" />
+  </a>
+  <a href="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=pei711&theme=calm&layout=compact&langs_count=8&custom_title=Languages%20in%20my%20repos&v=20261216#gh-dark-mode-only">
+    <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=pei711&theme=calm&layout=compact&langs_count=8&custom_title=Languages%20in%20my%20repos&v=20261216#gh-dark-mode-only" alt="Languages by code size in Junpei Zhang's public, non-forked repositories" height="185" />
+  </a>
+</div>
+
+<div align="center">
+  <sub>Stats-card snapshot verified on 2026-12-16: 98 stars · 503 commits · 436 pull requests · 6 issues.</sub>
+  <br />
+  <sub>Language percentages reflect public, non-forked repositories (Python Agent runtime + Java/TypeScript full-stack backend).</sub>
+</div>
+
+## Core stack
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+<div align="center">
+  <sub>Open to AI Agent Engineering &amp; Java Backend internships (available within 1 week · 5 days/week · 6+ months). Always happy to collaborate on agent runtimes, backend systems, and open source.</sub>
+</div>
