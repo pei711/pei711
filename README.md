@@ -100,6 +100,15 @@
 </div>
 
 <div align="center">
+  <a href="https://ghfind.com/u/pei711?ref=badge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/pei711?theme=dark&lang=zh" />
+      <img src="https://ghfind.com/api/card/mini/pei711?theme=light&lang=zh" alt="GitHub Roast 评分卡" width="440" />
+    </picture>
+  </a>
+</div>
+
+<div align="center">
   <sub>统计快照核验于 2026-12-16：98 Stars · 503 Commits · 436 Pull Requests · 6 Issues。</sub>
   <br />
   <sub>语言占比基于公开非 Fork 仓库代码量统计（含 Python Agent 运行时及 Java / TypeScript 全栈后端）。</sub>
