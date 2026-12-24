@@ -69,7 +69,7 @@
   </tr>
 </table>
 
-<sub>截至 2026-12-16 核验：累计向外部开源项目合并 <a href="https://github.com/pulls?q=is%3Apr+author%3Apei711+is%3Amerged+-user%3Apei711">101 个 PR</a>，其余还包括 <a href="https://github.com/CopilotKit/CopilotKit/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">CopilotKit</a>（3 PR）、<a href="https://github.com/vercel/ai/pull/24407">Vercel AI SDK</a>、<a href="https://github.com/PrefectHQ/fastmcp/pull/5570">FastMCP</a> 与 <a href="https://github.com/agentscope-ai/agentscope/pull/3504">AgentScope</a>。</sub>
+<sub>截至 2026-12-25 核验：累计向外部开源项目合并 <a href="https://github.com/pulls?q=is%3Apr+author%3Apei711+is%3Amerged+-user%3Apei711">102 个 PR</a>，其余还包括 <a href="https://github.com/CopilotKit/CopilotKit/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">CopilotKit</a>（3 PR）、<a href="https://github.com/vercel/ai/pull/24407">Vercel AI SDK</a>、<a href="https://github.com/PrefectHQ/fastmcp/pull/5570">FastMCP</a> 与 <a href="https://github.com/agentscope-ai/agentscope/pull/3504">AgentScope</a>。</sub>
 
 ## 专注方向
 
