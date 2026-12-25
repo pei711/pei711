@@ -4,7 +4,7 @@
 
 ### AI Agent 工程化 · Java 后端开发 · 开源贡献者
 
-厦门大学信息学院（特色化示范性软件学院）本科在读，专注构建高可靠的 AI Agent Harness（[CodeFlow-harness](https://github.com/pei711/CodeFlow-harness)）与高并发 Java 后端系统（[邻里药房](https://github.com/pei711/linli-pharmacy)），已向 [Headroom](https://github.com/headroomlabs-ai/headroom)、[nanobot](https://github.com/HKUDS/nanobot)、[Dify](https://github.com/langgenius/dify)、[OpenHands](https://github.com/OpenHands/OpenHands) 等开源项目累计合并 **102 个 PR**。
+厦门大学信息学院（特色化示范性软件学院）本科在读，专注构建高可靠的 AI Agent Harness（[CodeFlow-harness](https://github.com/pei711/CodeFlow-harness)）与高并发 Java 后端系统（[邻里药房](https://github.com/pei711/linli-pharmacy)），已向 [OpenClaw](https://github.com/openclaw/openclaw)、[Headroom](https://github.com/headroomlabs-ai/headroom)、[nanobot](https://github.com/HKUDS/nanobot)、[Dify](https://github.com/langgenius/dify)、[OpenHands](https://github.com/OpenHands/OpenHands) 等开源项目累计合并 **102 个 PR**。
 
 [![Followers](https://img.shields.io/github/followers/pei711?style=for-the-badge&logo=github&label=Follow&color=181717)](https://github.com/pei711?tab=followers)
 [![Email](https://img.shields.io/badge/Email-1259636180%40qq.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1259636180@qq.com)
@@ -33,34 +33,41 @@
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h3><a href="https://github.com/openclaw/openclaw">OpenClaw</a> · 397k+ ★ · 1 个合并 PR</h3>
+      <p>修复终端变宽后 CLI 进度标签宽度未恢复的问题（<code>#231202</code>），另有多个 PR 处于维护者复审中。</p>
+      <a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">查看合并记录 →</a>
+    </td>
+    <td width="50%" valign="top">
       <h3><a href="https://github.com/headroomlabs-ai/headroom">Headroom</a> · 82k+ ★ · 核心 PR #4494</h3>
       <p>将上下文批量压缩重构为单/批统一的保护拦截，防止误压系统提示词与不可变消息；补齐静态 Prompt Cache 前缀保护以避免击穿 KV Cache 命中率，并补充 162 行混合批次边界回归测试。</p>
       <a href="https://github.com/headroomlabs-ai/headroom/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">查看合并记录 →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/HKUDS/nanobot">nanobot</a> · 50k+ ★ · 3 个合并 PR</h3>
       <p>按 MCP 服务端能力声明按需发现工具，补全游标分页、防死循环检测与全量拉取后原子注册（<code>#6018</code>、<code>#6019</code>）；对照 WHATWG SSE 规范修复首行 UTF-8 BOM 解析，消除首个流式事件静默丢失（<code>#6050</code>）。</p>
       <a href="https://github.com/HKUDS/nanobot/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">查看合并记录 →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/langgenius/dify">Dify</a> · 163k+ ★ · 2 个合并 PR</h3>
       <p>修复 Agent 重放场景下工具调用 ID 不稳定问题以保障回放一致（<code>#43796</code>），并完善 Agent 运行时计费文档导航（<code>#46904</code>）。</p>
       <a href="https://github.com/langgenius/dify/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">查看合并记录 →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/OpenHands/OpenHands">OpenHands</a> · 95k+ ★ · 2 个合并 PR</h3>
       <p>在 MCP 请求头校验失败时展示具体错误字段以提升排障体验（<code>#17966</code>），并优化弹窗与技能标签浮层的 Esc 交互顺序（<code>#17967</code>）。</p>
       <a href="https://github.com/OpenHands/OpenHands/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">查看合并记录 →</a>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/cline/cline">Cline</a> · 72k+ ★ · 2 个合并 PR</h3>
       <p>在已配置 <code>max_output_tokens</code> 时不再将 LiteLLM 旧版 <code>max_tokens</code> 误判为输入上下文预算（<code>#15499</code>），并修复多处 SDK 与示例文档断链。</p>
       <a href="https://github.com/cline/cline/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">查看合并记录 →</a>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/assafelovic/gpt-researcher">GPT Researcher</a> · 31k+ ★ · 23 个合并 PR</h3>
       <p>统一加固 10+ 搜索检索器的 <code>query_domains</code> 域名过滤、非正 <code>max_results</code> 边界拦截与载荷解析容错，并补齐文档加载器边界兼容及 LLM 调用失败显式报错。</p>
