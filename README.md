@@ -34,7 +34,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/openclaw/openclaw">OpenClaw</a> · 397k+ ★ · 1 个合并 PR</h3>
-      <p>修复终端变宽后 CLI 进度标签宽度未恢复的问题（<code>#231202</code>），另有多个 PR 处于维护者复审中。</p>
+      <p>消息发送可靠性优化：针对插件响应过慢导致后续消息排队的问题，为各阶段的插件调用独立设置 15 秒超时；发送前再次校验回复是否有效，避免用户更新指令后仍收到过期回复；区分发送失败与发送结果未知，仅在确认消息未发出时重试，避免重复发送。浏览器进程安全回收：解决 OpenClaw 重启后后台残留 Chrome 进程持续占用内存和端口的问题，通过浏览器路径、用户数据目录和调试端口判断 Chrome 是否由 OpenClaw 启动，关闭前再次确认，避免因进程号复用而误关用户自己的浏览器。</p>
       <a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">查看合并记录 →</a>
     </td>
     <td width="50%" valign="top">
