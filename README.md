@@ -4,7 +4,7 @@
 
 ### AI Agent 工程化 · Java 后端开发 · 开源贡献者
 
-厦门大学信息学院（特色化示范性软件学院）本科在读，专注构建高可靠的 AI Agent Harness（[CodeFlow-harness](https://github.com/pei711/CodeFlow-harness)）与高并发 Java 后端系统（[邻里药房](https://github.com/pei711/linli-pharmacy)），已向 [OpenClaw](https://github.com/openclaw/openclaw)、[Headroom](https://github.com/headroomlabs-ai/headroom)、[nanobot](https://github.com/HKUDS/nanobot)、[Dify](https://github.com/langgenius/dify)、[OpenHands](https://github.com/OpenHands/OpenHands) 等开源项目累计合并 **103 个 PR**。
+厦门大学信息学院（特色化示范性软件学院）本科在读，专注构建高可靠的 AI Agent Harness（[CodeFlow-harness](https://github.com/pei711/CodeFlow-harness)）与高并发 Java 后端系统（[邻里药房](https://github.com/pei711/linli-pharmacy)），已向 [OpenClaw](https://github.com/openclaw/openclaw)、[Headroom](https://github.com/headroomlabs-ai/headroom)、[nanobot](https://github.com/HKUDS/nanobot)、[Dify](https://github.com/langgenius/dify)、[OpenHands](https://github.com/OpenHands/OpenHands) 等开源项目累计合并 **104 个 PR**。
 
 [![Followers](https://img.shields.io/github/followers/pei711?style=for-the-badge&logo=github&label=Follow&color=181717)](https://github.com/pei711?tab=followers)
 [![Email](https://img.shields.io/badge/Email-1259636180%40qq.com-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:1259636180@qq.com)
@@ -33,7 +33,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/openclaw/openclaw">OpenClaw</a> · 397k+ ★ · 2 个合并 PR</h3>
+      <h3><a href="https://github.com/openclaw/openclaw">OpenClaw</a> · 397k+ ★ · 3 个合并 PR</h3>
       <p>消息发送可靠性优化：针对插件响应过慢导致后续消息排队的问题，为各阶段的插件调用独立设置 15 秒超时；发送前再次校验回复是否有效，避免用户更新指令后仍收到过期回复；区分发送失败与发送结果未知，仅在确认消息未发出时重试，避免重复发送。浏览器进程安全回收：解决 OpenClaw 重启后后台残留 Chrome 进程持续占用内存和端口的问题，通过浏览器路径、用户数据目录和调试端口判断 Chrome 是否由 OpenClaw 启动，关闭前再次确认，避免因进程号复用而误关用户自己的浏览器。</p>
       <a href="https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">查看合并记录 →</a>
     </td>
@@ -76,7 +76,7 @@
   </tr>
 </table>
 
-<sub>截至 2026-12-27 核验：累计向外部开源项目合并 <a href="https://github.com/pulls?q=is%3Apr+author%3Apei711+is%3Amerged+-user%3Apei711">103 个 PR</a>，其余还包括 <a href="https://github.com/CopilotKit/CopilotKit/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">CopilotKit</a>（3 PR）、<a href="https://github.com/vercel/ai/pull/24407">Vercel AI SDK</a>、<a href="https://github.com/PrefectHQ/fastmcp/pull/5570">FastMCP</a> 与 <a href="https://github.com/agentscope-ai/agentscope/pull/3504">AgentScope</a>。</sub>
+<sub>截至 2026-12-31 核验：累计向外部开源项目合并 <a href="https://github.com/pulls?q=is%3Apr+author%3Apei711+is%3Amerged+-user%3Apei711">104 个 PR</a>，其余还包括 <a href="https://github.com/CopilotKit/CopilotKit/pulls?q=is%3Apr+author%3Apei711+is%3Amerged">CopilotKit</a>（3 PR）、<a href="https://github.com/vercel/ai/pull/24407">Vercel AI SDK</a>、<a href="https://github.com/PrefectHQ/fastmcp/pull/5570">FastMCP</a> 与 <a href="https://github.com/agentscope-ai/agentscope/pull/3504">AgentScope</a>。</sub>
 
 ## 专注方向
 
